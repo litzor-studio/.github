@@ -14,10 +14,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://litzor-studio.github.io"><img src="https://img.shields.io/badge/Website-ff4fa3?style=for-the-badge" alt="Website: litzor-studio.github.io" /></a>
-  <a href="https://litzor-studio.github.io/games/"><img src="https://img.shields.io/badge/Roblox_games-39d5ff?style=for-the-badge&logo=roblox&logoColor=140d2e" alt="Play our Roblox games" /></a>
-  <a href="https://www.instagram.com/litzorstudio/"><img src="https://img.shields.io/badge/Instagram-ff9a3c?style=for-the-badge&logo=instagram&logoColor=140d2e" alt="Instagram @litzorstudio" /></a>
-  <a href="https://www.threads.com/@litzorstudio"><img src="https://img.shields.io/badge/Threads-ffd23f?style=for-the-badge&logo=threads&logoColor=140d2e" alt="Threads @litzorstudio" /></a>
+  <a href="https://litzor-studio.github.io"><b>litzor-studio.github.io</b></a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/litzorstudio/">Instagram</a> &nbsp;·&nbsp;
+  <a href="https://www.threads.com/@litzorstudio">Threads</a>
 </p>
 
 <p align="center">

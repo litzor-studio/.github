@@ -1,6 +1,8 @@
 <!--
   Litzor Studio — GitHub organization main page.
-  Structure: this page = the studio's main page. One DOOR per category (games, apps, web services, open source...).
+  Roles (2026-11-29): the website litzor-studio.github.io is the front door for players and app users;
+  this GitHub page is the signpost for GitHub visitors. Same doors, and every door opens on the website.
+  Structure: one DOOR per category (games, apps, web services, open source...).
   Each open door links to that category's own main page. A category that is not open yet shows "Not open yet" and links back
   to this page (GitHub would otherwise link a bare picture to the picture file itself).
   Images live in profile/assets/ and are linked by full address so they show on the organization page.
@@ -31,7 +33,7 @@
   <img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-explore-light.png" width="100%" alt="01 Explore by category" />
 </picture>
 
-<p align="center"><sub>Pick a door. Every category has its own main page.</sub></p>
+<p align="center"><sub>Pick a door. Each one opens that category's main page on our website, <a href="https://litzor-studio.github.io">litzor-studio.github.io</a>.</sub></p>
 
 <table>
 <tr>

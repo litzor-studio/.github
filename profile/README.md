@@ -1,7 +1,8 @@
 <!--
   Litzor Studio — GitHub organization main page.
   Structure: this page = the studio's main page. One DOOR per category (games, apps, web services, open source...).
-  Each open door links to that category's own main page. A category that is not open yet shows "Not open yet" and no link.
+  Each open door links to that category's own main page. A category that is not open yet shows "Not open yet" and links back
+  to this page (GitHub would otherwise link a bare picture to the picture file itself).
   Images live in profile/assets/ and are linked by full address so they show on the organization page.
   Rules: only things that are public go here. Paid games say "Free to play · In-game purchases".
   No tracking widgets, no personal details.
@@ -53,12 +54,12 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/door-services.png" width="100%" alt="Web services door: not open yet" /><br/>
+<a href="https://github.com/litzor-studio"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/door-services.png" width="100%" alt="Web services door: not open yet" /></a><br/>
 <b>Web services</b> &nbsp;<sub>NOT OPEN YET</sub><br/>
 <sub>This door opens when our first web service goes live.</sub>
 </td>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/door-opensource.png" width="100%" alt="Open source door: not open yet" /><br/>
+<a href="https://github.com/litzor-studio"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/door-opensource.png" width="100%" alt="Open source door: not open yet" /></a><br/>
 <b>Open source</b> &nbsp;<sub>NOT OPEN YET</sub><br/>
 <sub>Tools and templates we build along the way will be published here.</sub>
 </td>

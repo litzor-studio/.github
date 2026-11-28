@@ -1,5 +1,7 @@
 <!--
-  Litzor Studio — GitHub profile.
+  Litzor Studio — GitHub organization main page.
+  Structure: this page = the studio's main page. One DOOR per category (games, apps, web services, open source...).
+  Each open door links to that category's own main page. A category that is not open yet shows "Not open yet" and no link.
   Images live in profile/assets/ and are linked by full address so they show on the organization page.
   Rules: only things that are public go here. Paid games say "Free to play · In-game purchases".
   No tracking widgets, no personal details.
@@ -25,39 +27,51 @@
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-make-dark.png" />
-  <img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-make-light.png" width="100%" alt="01 What we make" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-explore-dark.png" />
+  <img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-explore-light.png" width="100%" alt="01 Explore by category" />
 </picture>
+
+<p align="center"><sub>Pick a door. Every category has its own main page.</sub></p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://www.roblox.com/games/137394025141296"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/turbo-world-tour.jpg" width="100%" alt="Turbo World Tour on Roblox: race 7 rivals on 8 tracks in 5 countries" /></a><br/>
-<b>Turbo World Tour</b> &nbsp;<sub>ROBLOX · RACING · NEW</sub><br/>
-<sub>Race 7 rivals on sky roads and world circuits: Japan, Egypt, Italy, Korea and the Alps. Pop the golden jackpot blimp, dodge the sky storm and style your car.</sub><br/>
-<sub><a href="https://www.roblox.com/games/137394025141296"><b>▶ Play on Roblox</b></a> &nbsp;·&nbsp; Free to play · In-game purchases</sub>
+<a href="https://litzor-studio.github.io/games/"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/door-games.png" width="100%" alt="Games door: enter the Litzor Studio Roblox games page" /></a><br/>
+<a href="https://litzor-studio.github.io/games/"><b>Roblox Games</b></a> &nbsp;<sub>2 GAMES</sub><br/>
+<sub>Turbo World Tour · Domino Dive</sub><br/>
+<sub>Race seven rival cars around the world, or dive from a toy catapult and smash a new toy world every stage.</sub><br/>
+<sub><a href="https://litzor-studio.github.io/games/"><b>See all games →</b></a> &nbsp;·&nbsp; Free to play · In-game purchases</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://www.roblox.com/games/86253122970124"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/domino-dive.jpg" width="100%" alt="Domino Dive on Roblox: launch, dive and smash a toy world" /></a><br/>
-<b>Domino Dive</b> &nbsp;<sub>ROBLOX · PHYSICS · PARTY</sub><br/>
-<sub>Launch yourself from a toy catapult, dive and smash a new toy world every stage. Play solo or with friends.</sub><br/>
-<sub><a href="https://www.roblox.com/games/86253122970124"><b>▶ Play on Roblox</b></a> &nbsp;·&nbsp; Free to play · In-game purchases</sub>
+<a href="https://litzor-studio.github.io/apps/"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/door-apps.png" width="100%" alt="Apps door: enter the Litzor Studio apps page" /></a><br/>
+<a href="https://litzor-studio.github.io/apps/"><b>Apps</b></a> &nbsp;<sub>ANDROID</sub><br/>
+<sub>DrowsyFree · Coming soon to Google Play</sub><br/>
+<sub>DrowsyFree uses your phone's front camera to spot drowsy eyes, yawning and looking away while you drive, and sounds an alert.</sub><br/>
+<sub><a href="https://litzor-studio.github.io/apps/"><b>See all apps →</b></a> &nbsp;·&nbsp; Free to download · In-app purchases<br/>
+<i>A driving aid that cannot prevent every accident. If you feel sleepy, stop somewhere safe and rest.</i></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://litzor-studio.github.io/apps/"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/drowsyfree.jpg" width="100%" alt="DrowsyFree, coming soon to Google Play" /></a><br/>
-<b>DrowsyFree</b> &nbsp;<sub>ANDROID · DRIVING SAFETY · COMING SOON</sub><br/>
-<sub>Uses your phone's front camera to spot drowsy eyes, yawning and looking away while you drive, and sounds an alert. Camera images stay on your phone.</sub><br/>
-<sub><a href="https://litzor-studio.github.io/apps/"><b>About the app</b></a> &nbsp;·&nbsp; <a href="https://litzor-studio.github.io/drowsyfree-privacy-policy/">Privacy policy</a> &nbsp;·&nbsp; Free to download · In-app purchases<br/>
-<i>A driving aid that cannot prevent every accident. If you feel sleepy, stop somewhere safe and rest.</i></sub>
+<img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/door-services.png" width="100%" alt="Web services door: not open yet" /><br/>
+<b>Web services</b> &nbsp;<sub>NOT OPEN YET</sub><br/>
+<sub>This door opens when our first web service goes live.</sub>
 </td>
-<td width="50%" valign="middle" align="center">
-<sub>More games, apps and services are on the way.<br/>
-Every one gets its own page on <a href="https://litzor-studio.github.io">litzor-studio.github.io</a>.</sub>
+<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/door-opensource.png" width="100%" alt="Open source door: not open yet" /><br/>
+<b>Open source</b> &nbsp;<sub>NOT OPEN YET</sub><br/>
+<sub>Tools and templates we build along the way will be published here.</sub>
 </td>
 </tr>
 </table>
+
+<!--
+  To OPEN a door (example: web services went live at https://litzor-studio.github.io/services/):
+    1. make_profile_assets.py → DOORS → that door "open": True → run it (the picture gets the gold ENTER sign)
+    2. here: wrap the door picture and the title in <a href="CATEGORY MAIN PAGE">…</a>,
+       replace NOT OPEN YET with what is inside (e.g. 1 SERVICE), add one line on what it is and a "See all … →" link.
+  To ADD a new category: add a door to DOORS in make_profile_assets.py, then a new <td> here (two per row, newest category last).
+-->
 
 <br/>
 
@@ -76,32 +90,6 @@ Every one gets its own page on <a href="https://litzor-studio.github.io">litzor-
 <td width="50%" valign="top">🔒 <b>Only what's needed</b><br/><sub>Our games have no custom chat and collect no personal information. Our apps process camera images on your device and never upload them.</sub></td>
 </tr>
 </table>
-
-<br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-oss-dark.png" />
-  <img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-oss-light.png" width="100%" alt="03 Open source" />
-</picture>
-
-<p align="center">
-  <sub>Nothing public here yet. Tools and templates we build along the way will be published in this space.</sub>
-</p>
-
-<!--
-  To add an open-source project, replace the paragraph above with a table like this (two cards per row):
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/litzor-studio/REPO"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/oss-REPO.jpg" width="100%" alt="REPO: what it does" /></a><br/>
-<a href="https://github.com/litzor-studio/REPO"><b>REPO</b></a> &nbsp;<img src="https://img.shields.io/github/stars/litzor-studio/REPO?style=flat-square&label=%E2%98%85&labelColor=140d2e&color=ffd23f" alt="stars" /><br/>
-<sub>One line: what it does, for whom.</sub>
-</td>
-<td width="50%" valign="top"></td>
-</tr>
-</table>
--->
 
 <br/>
 

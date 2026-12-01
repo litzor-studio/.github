@@ -6,6 +6,8 @@
   Each open door links to that category's own main page. A category that is not open yet shows "Not open yet" and links back
   to this page (GitHub would otherwise link a bare picture to the picture file itself).
   Images live in profile/assets/ and are linked by full address so they show on the organization page.
+  Sections (2026-12-02): 01 doors, 02 watch (two YouTube channels), 03 what's new (newest first, 5-6 lines), 04 how we work, 05 follow.
+  Never list other blogs or the old story channels here. When a new main video goes public, change 02 and VIDEOS in make_profile_assets.py.
   Rules: only things that are public go here. Paid games say "Free to play · In-game purchases".
   No tracking widgets, no personal details.
 -->
@@ -17,8 +19,10 @@
 
 <p align="center">
   <a href="https://litzor-studio.github.io"><b>litzor-studio.github.io</b></a> &nbsp;·&nbsp;
+  <a href="https://www.youtube.com/@litzor">YouTube</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/litzorstudio/">Instagram</a> &nbsp;·&nbsp;
-  <a href="https://www.threads.com/@litzorstudio">Threads</a>
+  <a href="https://www.threads.com/@litzorstudio">Threads</a> &nbsp;·&nbsp;
+  <a href="#follow">All accounts</a>
 </p>
 
 <p align="center">
@@ -78,8 +82,47 @@
 <br/>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-watch-dark.png" />
+  <img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-watch-light.png" width="100%" alt="02 Watch" />
+</picture>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://youtu.be/rz_aoPk6OhA"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/watch-turbo-world-tour-whats-new-roblox-racing-game.png" width="100%" alt="Watch on YouTube: Turbo World Tour, What's New. Free starter cars, pulse cannon and race together in our Roblox racing game" /></a><br/>
+<a href="https://youtu.be/rz_aoPk6OhA"><b>Turbo World Tour: What's New</b></a><br/>
+<sub>Free starter cars, the pulse cannon and racing together, in 57 seconds.</sub><br/>
+<sub><a href="https://www.youtube.com/@litzorgames"><b>Litzor Games</b></a> on YouTube · game clips and updates</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://youtu.be/w3LRSz69-EE"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/watch-litzor-studio-dev-log-1-roblox-racing-game.png" width="100%" alt="Watch on YouTube: dev log 1, how one founder and a team of AI helpers built a Roblox racing game" /></a><br/>
+<a href="https://youtu.be/w3LRSz69-EE"><b>Dev log 1: a Roblox racing game in 5 days</b></a><br/>
+<sub>How one founder and a team of AI helpers built Turbo World Tour.</sub><br/>
+<sub><a href="https://www.youtube.com/@litzor"><b>Litzor Studio</b></a> on YouTube · dev logs and launches</sub>
+</td>
+</tr>
+</table>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-news-dark.png" />
+  <img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-news-light.png" width="100%" alt="03 What's new" />
+</picture>
+
+<table>
+<tr><td width="20%" valign="top"><sub>Nov 30, 2026</sub></td><td width="80%"><b>Turbo World Tour on video</b><br/><sub>The What's New video and the first Short are on <a href="https://www.youtube.com/@litzorgames">Litzor Games</a>.</sub></td></tr>
+<tr><td valign="top"><sub>Nov 29, 2026</sub></td><td><b>Turbo World Tour update</b><br/><sub>Three free starter cars, a pulse cannon that bumps rival cars aside, races with the players in your server, and your own keys on PC.</sub></td></tr>
+<tr><td valign="top"><sub>Nov 28, 2026</sub></td><td><b>Domino Dive: Christmas hats</b><br/><sub>Four holiday hats to wear in the game, free during the Christmas season.</sub></td></tr>
+<tr><td valign="top"><sub>Nov 26, 2026</sub></td><td><b>Turbo World Tour opened on Roblox</b><br/><sub>Eight courses around the world and in the sky, with seven rivals on the grid.</sub></td></tr>
+<tr><td valign="top"><sub>Nov 23, 2026</sub></td><td><b>Domino Dive opened on Roblox</b><br/><sub>Our first game: dive from a toy catapult and smash a new toy world every stage.</sub></td></tr>
+</table>
+
+<br/>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-work-dark.png" />
-  <img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-work-light.png" width="100%" alt="02 How we work" />
+  <img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-work-light.png" width="100%" alt="04 How we work" />
 </picture>
 
 <table>
@@ -92,6 +135,24 @@
 <td width="50%" valign="top">🔒 <b>Only what's needed</b><br/><sub>Our games have no custom chat and collect no personal information. Our apps process camera images on your device and never upload them.</sub></td>
 </tr>
 </table>
+
+<br/>
+
+<a name="follow"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-follow-dark.png" />
+  <img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-follow-light.png" width="100%" alt="05 Follow" />
+</picture>
+
+<table>
+<tr><td width="20%"></td><td width="40%"><b>Litzor Studio</b><br/><sub>the company: launches and dev logs</sub></td><td width="40%"><b>Litzor Games</b><br/><sub>the games: clips and updates</sub></td></tr>
+<tr><td><b>YouTube</b></td><td><a href="https://www.youtube.com/@litzor">@litzor</a></td><td><a href="https://www.youtube.com/@litzorgames">@litzorgames</a></td></tr>
+<tr><td><b>Instagram</b></td><td><a href="https://www.instagram.com/litzorstudio/">@litzorstudio</a></td><td><a href="https://www.instagram.com/litzorgames/">@litzorgames</a></td></tr>
+<tr><td><b>Threads</b></td><td><a href="https://www.threads.com/@litzorstudio">@litzorstudio</a></td><td><a href="https://www.threads.com/@litzorgames">@litzorgames</a></td></tr>
+<tr><td><b>Website</b></td><td><a href="https://litzor-studio.github.io">litzor-studio.github.io</a></td><td><a href="https://litzor-studio.github.io/games/">litzor-studio.github.io/games</a></td></tr>
+</table>
+
+<!-- X: add a row to the table above when @litzorstudio and @litzorgames exist (CEO 2026-12-02). -->
 
 <br/>
 

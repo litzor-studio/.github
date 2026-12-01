@@ -111,7 +111,7 @@
 </picture>
 
 <table>
-<tr><td width="20%" valign="top"><sub>Nov 30, 2026</sub></td><td width="80%"><b>Turbo World Tour on video</b><br/><sub>The What's New video and the first Short are on <a href="https://www.youtube.com/@litzorgames">Litzor Games</a>.</sub></td></tr>
+<tr><td width="150" valign="top"><sub>Nov 30, 2026</sub></td><td width="850"><b>Turbo World Tour on video</b><br/><sub>The What's New video and the first Short are on <a href="https://www.youtube.com/@litzorgames">Litzor Games</a>.</sub></td></tr>
 <tr><td valign="top"><sub>Nov 29, 2026</sub></td><td><b>Turbo World Tour update</b><br/><sub>Three free starter cars, a pulse cannon that bumps rival cars aside, races with the players in your server, and your own keys on PC.</sub></td></tr>
 <tr><td valign="top"><sub>Nov 28, 2026</sub></td><td><b>Domino Dive: Christmas hats</b><br/><sub>Four holiday hats to wear in the game, free during the Christmas season.</sub></td></tr>
 <tr><td valign="top"><sub>Nov 26, 2026</sub></td><td><b>Turbo World Tour opened on Roblox</b><br/><sub>Eight courses around the world and in the sky, with seven rivals on the grid.</sub></td></tr>
@@ -145,7 +145,7 @@
 </picture>
 
 <table>
-<tr><td width="20%"></td><td width="40%"><b>Litzor Studio</b><br/><sub>the company: launches and dev logs</sub></td><td width="40%"><b>Litzor Games</b><br/><sub>the games: clips and updates</sub></td></tr>
+<tr><td width="150"></td><td width="425"><b>Litzor Studio</b><br/><sub>the company: launches and dev logs</sub></td><td width="425"><b>Litzor Games</b><br/><sub>the games: clips and updates</sub></td></tr>
 <tr><td><b>YouTube</b></td><td><a href="https://www.youtube.com/@litzor">@litzor</a></td><td><a href="https://www.youtube.com/@litzorgames">@litzorgames</a></td></tr>
 <tr><td><b>Instagram</b></td><td><a href="https://www.instagram.com/litzorstudio/">@litzorstudio</a></td><td><a href="https://www.instagram.com/litzorgames/">@litzorgames</a></td></tr>
 <tr><td><b>Threads</b></td><td><a href="https://www.threads.com/@litzorstudio">@litzorstudio</a></td><td><a href="https://www.threads.com/@litzorgames">@litzorgames</a></td></tr>

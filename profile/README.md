@@ -139,6 +139,7 @@
 <br/>
 
 <a name="follow"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-follow-dark.png" />
   <img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/sec-follow-light.png" width="100%" alt="05 Follow" />

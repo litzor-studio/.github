@@ -22,6 +22,7 @@
   <a href="https://www.youtube.com/@litzor">YouTube</a> &nbsp;·&nbsp;
   <a href="https://www.instagram.com/litzorstudio/">Instagram</a> &nbsp;·&nbsp;
   <a href="https://www.threads.com/@litzorstudio">Threads</a> &nbsp;·&nbsp;
+  <a href="https://x.com/litzorstudio">X</a> &nbsp;·&nbsp;
   <a href="#follow">All accounts</a>
 </p>
 
@@ -150,10 +151,11 @@
 <tr><td><b>YouTube</b></td><td><a href="https://www.youtube.com/@litzor">@litzor</a></td><td><a href="https://www.youtube.com/@litzorgames">@litzorgames</a></td></tr>
 <tr><td><b>Instagram</b></td><td><a href="https://www.instagram.com/litzorstudio/">@litzorstudio</a></td><td><a href="https://www.instagram.com/litzorgames/">@litzorgames</a></td></tr>
 <tr><td><b>Threads</b></td><td><a href="https://www.threads.com/@litzorstudio">@litzorstudio</a></td><td><a href="https://www.threads.com/@litzorgames">@litzorgames</a></td></tr>
+<tr><td><b>X</b></td><td><a href="https://x.com/litzorstudio">@litzorstudio</a></td><td><sub>game clips are on @litzorstudio too</sub></td></tr>
 <tr><td><b>Website</b></td><td><a href="https://litzor-studio.github.io">litzor-studio.github.io</a></td><td><a href="https://litzor-studio.github.io/games/">litzor-studio.github.io/games</a></td></tr>
 </table>
 
-<!-- X: add a row to the table above when @litzorstudio and @litzorgames exist (CEO 2026-12-02). -->
+<!-- X: @litzorstudio since 2026-12-02. Put @litzorgames in the last cell when that account exists. -->
 
 <br/>
 

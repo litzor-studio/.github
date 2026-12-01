@@ -151,7 +151,7 @@
 <tr><td><b>YouTube</b></td><td><a href="https://www.youtube.com/@litzor">@litzor</a></td><td><a href="https://www.youtube.com/@litzorgames">@litzorgames</a></td></tr>
 <tr><td><b>Instagram</b></td><td><a href="https://www.instagram.com/litzorstudio/">@litzorstudio</a></td><td><a href="https://www.instagram.com/litzorgames/">@litzorgames</a></td></tr>
 <tr><td><b>Threads</b></td><td><a href="https://www.threads.com/@litzorstudio">@litzorstudio</a></td><td><a href="https://www.threads.com/@litzorgames">@litzorgames</a></td></tr>
-<tr><td><b>X</b></td><td><a href="https://x.com/litzorstudio">@litzorstudio</a></td><td><sub>game clips are on @litzorstudio too</sub></td></tr>
+<tr><td><b>X</b></td><td><a href="https://x.com/litzorstudio">@litzorstudio</a></td><td></td></tr>
 <tr><td><b>Website</b></td><td><a href="https://litzor-studio.github.io">litzor-studio.github.io</a></td><td><a href="https://litzor-studio.github.io/games/">litzor-studio.github.io/games</a></td></tr>
 </table>
 

@@ -44,10 +44,10 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://litzor-studio.github.io/games/"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/door-games.png" width="100%" alt="Games door: enter the Litzor Studio Roblox games page" /></a><br/>
-<a href="https://litzor-studio.github.io/games/"><b>Roblox Games</b></a> &nbsp;<sub>2 GAMES</sub><br/>
-<sub>Turbo World Tour · Domino Dive</sub><br/>
-<sub>Race seven rival cars around the world, or dive from a toy catapult and smash a new toy world every stage.</sub><br/>
-<sub><a href="https://litzor-studio.github.io/games/"><b>See all games →</b></a> &nbsp;·&nbsp; Free to play · In-game purchases</sub>
+<a href="https://litzor-studio.github.io/games/"><b>Roblox Games</b></a> &nbsp;<sub>3 GAMES</sub><br/>
+<sub>Aurora Run · Turbo World Tour · Domino Dive</sub><br/>
+<sub>Sled 100 km to the aurora with your friends, race seven rival cars around the world, or dive from a toy catapult and smash a new toy world every stage.</sub><br/>
+<sub><a href="https://litzor-studio.github.io/games/"><b>See all games →</b></a> &nbsp;·&nbsp; Free to play · Some games have in-game purchases</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://litzor-studio.github.io/apps/"><img src="https://raw.githubusercontent.com/litzor-studio/.github/main/profile/assets/door-apps.png" width="100%" alt="Apps door: enter the Litzor Studio apps page" /></a><br/>
@@ -112,7 +112,8 @@
 </picture>
 
 <table>
-<tr><td width="150" valign="top"><sub>Nov 30, 2026</sub></td><td width="850"><b>Turbo World Tour on video</b><br/><sub>The What's New video and the first Short are on <a href="https://www.youtube.com/@litzorgames">Litzor Games</a>.</sub></td></tr>
+<tr><td width="150" valign="top"><sub>Dec 6, 2026</sub></td><td width="850"><b>Aurora Run opened on Roblox</b><br/><sub>A co-op sled adventure: ride 100 km through snowy mountains with your friends, camp every night and see the aurora at the summit.</sub></td></tr>
+<tr><td valign="top"><sub>Nov 30, 2026</sub></td><td><b>Turbo World Tour on video</b><br/><sub>The What's New video and the first Short are on <a href="https://www.youtube.com/@litzorgames">Litzor Games</a>.</sub></td></tr>
 <tr><td valign="top"><sub>Nov 29, 2026</sub></td><td><b>Turbo World Tour update</b><br/><sub>Three free starter cars, a pulse cannon that bumps rival cars aside, races with the players in your server, and your own keys on PC.</sub></td></tr>
 <tr><td valign="top"><sub>Nov 28, 2026</sub></td><td><b>Domino Dive: Christmas hats</b><br/><sub>Four holiday hats to wear in the game, free during the Christmas season.</sub></td></tr>
 <tr><td valign="top"><sub>Nov 26, 2026</sub></td><td><b>Turbo World Tour opened on Roblox</b><br/><sub>Eight courses around the world and in the sky, with seven rivals on the grid.</sub></td></tr>
